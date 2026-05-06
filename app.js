@@ -13,7 +13,7 @@
 const BACKEND_URL =
   window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
     ? "http://localhost:8000"
-    : "https://parkmed-voice-demo.onrender.com"; // Replace with actual Render URL.
+    : "https://parkmed-voice-demo-production.up.railway.app";
 
 const REALTIME_URL = "https://api.openai.com/v1/realtime";
 
